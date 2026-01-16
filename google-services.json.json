@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "750294636162",
+    "project_id": "android-based-smart-ad44d",
+    "storage_bucket": "android-based-smart-ad44d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750294636162:android:c449fc9cafde9f72c3069b",
+        "android_client_info": {
+          "package_name": "com.androidsmart.app"
+
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcmPRZgRKKHlgmaSU4IJo7zxuo0RfI4r8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

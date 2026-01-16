@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "276032598324",
+    "project_id": "brigadier-b276a",
+    "storage_bucket": "brigadier-b276a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:276032598324:android:95d10e0a80f4a7de327561",
+        "android_client_info": {
+          "package_name": "com.example.smartattendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEeBDly0Hi9_nMQmFPxodXNBKho4-cGHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
