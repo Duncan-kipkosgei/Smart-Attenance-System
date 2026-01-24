@@ -8,6 +8,8 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageView;
+import android.widget.Spinner;
+import android.widget.ArrayAdapter;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
@@ -26,7 +28,7 @@ public class GenerateQRActivity extends AppCompatActivity {
 
     private static final int LOCATION_PERMISSION_REQUEST_CODE = 100;
     private FusedLocationProviderClient fusedLocationClient;
-    private EditText unitCodeEt;
+    private Spinner unitCodeSpinner;
     private ImageView qrImage;
 
     @Override
@@ -35,12 +37,21 @@ public class GenerateQRActivity extends AppCompatActivity {
         setContentView(R.layout.activity_generate_qr);
 
         fusedLocationClient = LocationServices.getFusedLocationProviderClient(this);
-        unitCodeEt = findViewById(R.id.unitCodeEt);
+        fusedLocationClient = LocationServices.getFusedLocationProviderClient(this);
+        unitCodeSpinner = findViewById(R.id.unitCodeSpinner);
         Button generateBtn = findViewById(R.id.generateBtn);
         qrImage = findViewById(R.id.qrImage);
 
+        // Populate Spinner
+        ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(this,
+                R.array.science_engineering_courses, android.R.layout.simple_spinner_item);
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        unitCodeSpinner.setAdapter(adapter);
+
         generateBtn.setOnClickListener(v -> {
-            String unitCode = unitCodeEt.getText().toString().trim();
+            String selectedItem = unitCodeSpinner.getSelectedItem().toString();
+            // Extract unit code (first part of the string)
+            String unitCode = selectedItem.split(" - ")[0];
             if (unitCode.isEmpty()) {
                 Toast.makeText(this, "Please enter a unit code", Toast.LENGTH_SHORT).show();
                 return;
@@ -60,7 +71,8 @@ public class GenerateQRActivity extends AppCompatActivity {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults);
         if (requestCode == LOCATION_PERMISSION_REQUEST_CODE) {
             if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
-                String unitCode = unitCodeEt.getText().toString().trim();
+                String selectedItem = unitCodeSpinner.getSelectedItem().toString();
+                String unitCode = selectedItem.split(" - ")[0];
                 if (!unitCode.isEmpty()) {
                     generateQRWithLocation(unitCode);
                 }

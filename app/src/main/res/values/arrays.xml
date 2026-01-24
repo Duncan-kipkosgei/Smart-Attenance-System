@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="science_engineering_courses">
+        <!-- Computer Science -->
+        <item>COM 110 - Introduction to Computer Science</item>
+        <item>COM 111 - Introduction to Programming</item>
+        <item>COM 120 - Computer Mathematics</item>
+        <item>COM 210 - Data Structures and Algorithms</item>
+        <item>COM 211 - Object Oriented Programming</item>
+        <item>COM 220 - Database Systems</item>
+        <item>COM 310 - Software Engineering</item>
+        <item>COM 311 - Web Development</item>
+        <item>COM 320 - Operating Systems</item>
+        <item>COM 410 - Artificial Intelligence</item>
+        <item>COM 411 - Computer Security</item>
+        
+        <!-- Information Technology -->
+        <item>INT 110 - Introduction to IT</item>
+        <item>INT 111 - Computer Hardware</item>
+        <item>INT 210 - Networking Essentials</item>
+        <item>INT 211 - System Analysis and Design</item>
+        <item>INT 310 - IT Project Management</item>
+        <item>INT 311 - Multimedia Systems</item>
+        <item>INT 410 - Cloud Computing</item>
+        <item>INT 411 - Network Administration</item>
+
+        <!-- Electrical and Electronic Engineering -->
+        <item>EEE 110 - Circuit Theory I</item>
+        <item>EEE 111 - Engineering Mathematics I</item>
+        <item>EEE 210 - Digital Electronics</item>
+        <item>EEE 211 - Signals and Systems</item>
+        <item>EEE 310 - Microprocessors</item>
+        <item>EEE 311 - Power Systems</item>
+        <item>EEE 410 - Control Systems</item>
+        <item>EEE 411 - Telecommunications</item>
+
+        <!-- Civil Engineering -->
+        <item>CVE 110 - Engineering Drawing</item>
+        <item>CVE 111 - Engineering Mechanics</item>
+        <item>CVE 210 - Surveying</item>
+        <item>CVE 211 - Fluid Mechanics</item>
+        <item>CVE 310 - Structural Analysis</item>
+        <item>CVE 311 - Soil Mechanics</item>
+        <item>CVE 410 - Transportation Engineering</item>
+        <item>CVE 411 - Public Health Engineering</item>
+
+        <!-- Mechanical Engineering -->
+        <item>MEC 110 - Workshop Technology</item>
+        <item>MEC 111 - Engineering Materials</item>
+        <item>MEC 210 - Thermodynamics</item>
+        <item>MEC 211 - Mechanics of Machines</item>
+        <item>MEC 310 - Fluid Dynamics</item>
+        <item>MEC 311 - Heat Transfer</item>
+        <item>MEC 410 - Renewable Energy Systems</item>
+        <item>MEC 411 - Computer Aided Design</item>
+    </string-array>
+
+    <string-array name="departments_array">
+        <item>Computer Science</item>
+        <item>Information Technology</item>
+        <item>Software Engineering</item>
+        <item>Computer Security and Forensics</item>
+        <item>Electrical and Electronic Engineering</item>
+        <item>Telecommunication and Information Engineering</item>
+        <item>Civil Engineering</item>
+        <item>Mechanical Engineering</item>
+        <item>Mechatronic Engineering</item>
+        <item>Automotive Engineering</item>
+        <item>Mathematics and Computer Science</item>
+        <item>Actuarial Science</item>
+        <item>Physics</item>
+        <item>Chemistry</item>
+        <item>Industrial Chemistry</item>
+        
+        <!-- Medical Departments -->
+        <item>Medicine</item>
+        <item>Nursing</item>
+        <item>Pharmacy</item>
+        <item>Medical Laboratory Science</item>
+        <item>Public Health</item>
+
+        <!-- Business Departments -->
+        <item>Business Administration</item>
+        <item>Accounting and Finance</item>
+        <item>Economics</item>
+        <item>Human Resource Management</item>
+        <item>Procurement and Supply Chain Management</item>
+    </string-array>
+</resources>

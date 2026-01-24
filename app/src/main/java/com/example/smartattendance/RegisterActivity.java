@@ -58,8 +58,9 @@ public class RegisterActivity extends AppCompatActivity {
         loginLinkTv = findViewById(R.id.loginLinkTv);
 
         // Setup Department Spinner
-        String[] departments = {"Computer Science", "Information Technology", "Electrical Engineering", "Civil Engineering", "Mechanical Engineering"};
-        android.widget.ArrayAdapter<String> adapter = new android.widget.ArrayAdapter<>(this, android.R.layout.simple_spinner_dropdown_item, departments);
+        android.widget.ArrayAdapter<CharSequence> adapter = android.widget.ArrayAdapter.createFromResource(
+                this, R.array.departments_array, android.R.layout.simple_spinner_item);
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         departmentSpinner.setAdapter(adapter);
 
         // Register Button Click
